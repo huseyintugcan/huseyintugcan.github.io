@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Advancing Space Robotics through Control Theory
+subtitle: Advancing Physical Interaction in Robotics through Control Theory
 
 profile:
   align: right
@@ -24,7 +24,14 @@ I received my **B.Sc. in Mechatronics Engineering** as well as **Electronics Eng
 
 ## Research Interests 
 
-My research focuses on addressing challenges in **space robotics**, specifically for the development and maintenance of sustainable habitats on the Moon and Mars through the use of **bilateral teleoperation**. My primary focus is on developing control methods for **infinite-dimensional systems**, particularly in the context of time-delayed bilateral teleoperation. In this area, **passivity-based control** serves as the backbone of my research. I aim to enhance my expertise in **geometric data-driven control** methods to better analyze complex dynamical systems within robotics. Additionally, I have a strong interest in controlling **flexible** joint and **soft** robots. 
+My research focuses on developing control methodologies for robotic systems to achieve stable, safe, and transparent physical interaction with humans and their environments. **Passivity-based control** serves as the backbone of my research, with particular emphasis on variable impedance control, adaptive control, optimization-based control, and time-delayed bilateral teleoperation.
+
+From a theoretical perspective, I am particularly interested in the analysis and control of **nonlinear and infinite-dimensional dynamical systems**. I aim to further explore **geometric and data-driven control** methodologies to address the challenges associated with such systems. I am motivated by challenging robotic applications in which physical interaction, safety, and autonomy play a fundamental role. My research interests extend to **space robotics**, **medical robotics**, and the control of **soft robots**.
+
+<!-- I am particularly interested in contributing to the development and maintenance of sustainable habitats on the Moon and Mars through bilateral teleoperation and robotic autonomy. -->
+
+
+<!-- My research focuses on addressing challenges in **space robotics**, specifically for the development and maintenance of sustainable habitats on the Moon and Mars through the use of **bilateral teleoperation**. My primary focus is on developing control methods for **infinite-dimensional systems**, particularly in the context of time-delayed bilateral teleoperation. In this area, **passivity-based control** serves as the backbone of my research. I aim to enhance my expertise in **geometric data-driven control** methods to better analyze complex dynamical systems within robotics. Additionally, I have a strong interest in controlling **flexible** joint and **soft** robots.  -->
 
 <!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder. -->
 
